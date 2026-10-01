@@ -1,3 +1,6 @@
+CREATE DATABASE IF NOT EXISTS hotel_db;
+USE hotel_db;
+
 CREATE TABLE Clientes (
     id_cliente INT PRIMARY KEY AUTO_INCREMENT,
     nombre VARCHAR(100),
@@ -6,7 +9,7 @@ CREATE TABLE Clientes (
     correo_electronico VARCHAR(150)
 );
 
-clientesCREATE TABLE Habitaciones (
+CREATE TABLE Habitaciones (
     numero_habitacion INT PRIMARY KEY,
     tipo_habitacion VARCHAR(50),
     capacidad INT,
